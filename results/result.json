@@ -1,0 +1,17 @@
+{
+ "name": "wsod_c_wsl",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mAP50 above objectness alone",
+ "metric": "val mAP50 (Car, Pedestrian, Cyclist)",
+ "value": 0.0045,
+ "chance": 0.0002,
+ "first10_loss": 0.61839,
+ "last10_loss": 0.2238,
+ "gpu_h": 0.046,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 17:25",
+ "notes": "C-WSL (Gao et al. 2018): count-guided - per present class as many pseudo boxes as the image's object count (counts derived from the boxes, a weak count label), top proposals after NMS 0.3, for 3 OICR refinement streams; CorLoc (val, present classes) 0.048; 5011 train frames with image-level labels, 6000 steps; seed 777"
+}
